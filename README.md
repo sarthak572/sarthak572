@@ -13,19 +13,8 @@
   &nbsp;|&nbsp;
   <a href="https://leetcode.com/u/sarthakbansal2023/">LeetCode</a>
   &nbsp;|&nbsp;
-  <a href="mailto:aashwinrke@gmail.com">Email</a>
+  <a href="mailto:sarthakbansal2023@gmailcom.com">Email</a>
 </p>
-
----
-
-## Experience
-
-**Your Title**<br />
-**Company | City, Country | Mon YYYY - Present**
-
-- Impact-focused bullet with numbers (what you built, scale, tech used).
-- Another bullet.
-- Another bullet.
 
 ---
 
@@ -116,7 +105,6 @@
 ## Education
 
 **Your University, City**<br />
-**Degree | CGPA: X/10 | YYYY - YYYY**
+**Degree | YYYY - YYYY**
 
 Favorite Courses: Course 1, Course 2, Course 3
-
